@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FOCUS Care - Students</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="studentslist.css">
+</head>
+<body>
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="sidebar__brand">
+            <div class="sidebar__logo">F</div>
+            <div class="sidebar__brand-text">
+                <h1 class="sidebar__title">FOCUS Care</h1>
+                <p class="sidebar__subtitle">Fellowship Management</p>
+            </div>
+        </div>
+        
+        <button class="sidebar__button">
+            <span class="material-symbols-outlined">add</span>
+            New Student
+        </button>
+        
+        <nav class="sidebar__nav">
+            <a href="#" class="sidebar__link">
+                <span class="material-symbols-outlined">dashboard</span>
+                Dashboard
+            </a>
+            <a href="#" class="sidebar__link sidebar__link--active">
+                <span class="material-symbols-outlined material-symbols-outlined--filled">group</span>
+                Students
+            </a>
+            <a href="#" class="sidebar__link">
+                <span class="material-symbols-outlined">calendar_month</span>
+                Events
+            </a>
+            <a href="#" class="sidebar__link">
+                <span class="material-symbols-outlined">assignment_turned_in</span>
+                Follow-Up
+            </a>
+            <a href="#" class="sidebar__link">
+                <span class="material-symbols-outlined">diversity_3</span>
+                Family Groups
+            </a>
+        </nav>
+        
+        <div class="sidebar__footer">
+            <a href="#" class="sidebar__link">
+                <span class="material-symbols-outlined">settings</span>
+                Settings
+            </a>
+            <a href="#" class="sidebar__link">
+                <span class="material-symbols-outlined">help_outline</span>
+                Help
+            </a>
+        </div>
+    </aside>
+    
+    <!-- Header -->
+    <header class="header">
+        <div class="header__search">
+            <span class="material-symbols-outlined">search</span>
+            <input type="text" placeholder="Search FOCUS Care..." class="header__search-input">
+        </div>
+        
+        <div class="header__actions">
+            <button class="header__icon-btn">
+                <span class="material-symbols-outlined">notifications</span>
+            </button>
+            <button class="header__icon-btn">
+                <span class="material-symbols-outlined">help_outline</span>
+            </button>
+            <div class="header__avatar">
+                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDnsddedifqF_TXMjxxe51_wbuzWUa5zvv-mNBQlZ_Szi_zO4nSsxJ3kPchMni3yT0aRwhPX1ODgyXZ651EnRFMxhJIrDxrCOwxyuzNaZ-fbLdsAjJA1w58OpvvaKgdFSYrbFpcQ7rlqDCJ9J3kMEYftSR5-Fbml0k1THcQX6b34cc-Xt_8lgVFXf_jAIpb2hHOS9QxchJr1M8V6miKkzbEQ_3Nh-ChkDbZbtXI2Nm2M_lvRnCzTB3pBMxf-1vxqQIRncL_U17rnBE" alt="User profile">
+            </div>
+        </div>
+    </header>
+    
+    <!-- Main Content -->
+    <main class="main">
+        <div class="main__header">
+            <div class="main__title-area">
+                <h2 class="main__title">Students</h2>
+                <p class="main__subtitle">Manage and track student engagement</p>
+            </div>
+            
+            <div class="main__toolbar">
+                <div class="main__search">
+                    <span class="material-symbols-outlined">search</span>
+                    <input type="text" placeholder="Search students..." class="main__search-input">
+                </div>
+                <button class="btn btn--outline">
+                    <span class="material-symbols-outlined">filter_list</span>
+                    Filter
+                </button>
+            </div>
+        </div>
+        
+        <!-- Student Grid -->
+        <div class="student-grid">
+            <!-- Card 1: Active -->
+            <article class="student-card">
+                <div class="student-card__header">
+                    <div class="student-card__profile">
+                        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuC3GTq076vm_G1CRe-ICxuTILqIqGbAKtJfh64hYBV47WOTfCT3LkIOhzIFhmS6VnBYd0ldtfYFbJYr_FXkYpoM_tWDG0GYScgTLmGpkKhRVw3GvP4wNxhqt7gLq5-is4rNVRrHjVDMIGdI0Afm1gxdhIXLaO-qasnwTVBWKp64om_6VYVPXcqQeHCtgOBkcpyB7Qg-CWPY6gox-5MKkw7llpT1QAYonY0CF4auRauupjr-tno2kWH0AxIez-sWIeqy9U5g7rC4Ib0" alt="Sarah Jenkins" class="student-card__avatar">
+                        <div class="student-card__info">
+                            <h3 class="student-card__name">Firo Firoomsa</h3>
+                            <p class="student-card__department">Civil Engineering</p>
+                        </div>
+                    </div>
+                    <button class="student-card__menu">
+                        <span class="material-symbols-outlined">more_vert</span>
+                    </button>
+                </div>
+                
+                <div class="student-card__status">
+                    <span class="badge badge--active">Active</span>
+                </div>
+                
+                <div class="student-card__footer">
+                    <p class="student-card__activity">
+                        <span class="material-symbols-outlined">schedule</span>
+                        2 days ago
+                    </p>
+                    <a href="#" class="student-card__action">
+                        View <span class="material-symbols-outlined">arrow_forward</span>
+                    </a>
+                </div>
+            </article>
+            
+            <!-- Card 2: Needs Follow-up -->
+            <article class="student-card">
+                <div class="student-card__header">
+                    <div class="student-card__profile">
+                        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBbKJR35TY-DF00SK5M3z6lAPmdzyTL0uRUB14k5zI197MbgMgM_NhZB-fS5wfLJtkLLo6wf4VB_mMU4h8ogS58NZPRTfZ6JrRvxImyS8yAmj8EMcpj_6z731RcDWqraiLKrtGJX0WQGvju1StxSlM1xFGgELFbe0Yo0I71HB_eLE0Ekv31FUIVmdHFKu5OnSe0WIUMO0lhHEoizySIiM_vU6wXoVRM7945pDoIoqnbRZ_9qoxrb2iPvdFI6e1TbYn662sgVuE51a8" alt="Michael Chen" class="student-card__avatar">
+                        <div class="student-card__info">
+                            <h3 class="student-card__name">Tola Tuli</h3>
+                            <p class="student-card__department">Biology</p>
+                        </div>
+                    </div>
+                    <button class="student-card__menu">
+                        <span class="material-symbols-outlined">more_vert</span>
+                    </button>
+                </div>
+                
+                <div class="student-card__status">
+                    <span class="badge badge--follow-up">Needs Follow-up</span>
+                </div>
+                
+                <div class="student-card__footer">
+                    <p class="student-card__activity">
+                        <span class="material-symbols-outlined">schedule</span>
+                        1 week ago
+                    </p>
+                    <a href="#" class="student-card__action">
+                        View <span class="material-symbols-outlined">arrow_forward</span>
+                    </a>
+                </div>
+            </article>
+            
+            <!-- Card 3: Less Active -->
+            <article class="student-card">
+                <div class="student-card__header">
+                    <div class="student-card__profile">
+                         <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuC3GTq076vm_G1CRe-ICxuTILqIqGbAKtJfh64hYBV47WOTfCT3LkIOhzIFhmS6VnBYd0ldtfYFbJYr_FXkYpoM_tWDG0GYScgTLmGpkKhRVw3GvP4wNxhqt7gLq5-is4rNVRrHjVDMIGdI0Afm1gxdhIXLaO-qasnwTVBWKp64om_6VYVPXcqQeHCtgOBkcpyB7Qg-CWPY6gox-5MKkw7llpT1QAYonY0CF4auRauupjr-tno2kWH0AxIez-sWIeqy9U5g7rC4Ib0" alt="Sarah Jenkins" class="student-card__avatar">
+                        <div class="student-card__info">
+                            <h3 class="student-card__name">Bilillee Bilisa</h3>
+                            <p class="student-card__department">Software Engineering</p>
+                        </div>
+                    </div>
+                    <button class="student-card__menu">
+                        <span class="material-symbols-outlined">more_vert</span>
+                    </button>
+                </div>
+                
+                <div class="student-card__status">
+                    <span class="badge badge--less-active">Less Active</span>
+                </div>
+                
+                <div class="student-card__footer">
+                    <p class="student-card__activity">
+                        <span class="material-symbols-outlined">schedule</span>
+                        3 weeks ago
+                    </p>
+                    <a href="#" class="student-card__action">
+                        View <span class="material-symbols-outlined">arrow_forward</span>
+                    </a>
+                </div>
+            </article>
+            
+            <!-- Card 4: Active -->
+            <article class="student-card">
+                <div class="student-card__header">
+                    <div class="student-card__profile">
+                        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCZuCmr25L62P8an5nP8dhQb4cKuxValkvm2NisJ1pXAF3JoqILlmDW8-zNBCYL9iV20Jc6e4fj_wmB7TgypEYIzDMBuWVnBjHFIsrXh2ovjU1eEXFlNVxTQuSKSqn6IYDRKVYNh11NgHEV9gl-sh5WK7cbqplROLbfuuQ_2G10XIRnfSXACDyYGKiw_AiFmFM7mlx4yJeAfSUNKX0sU3wpm5xexmsms6aZNN0EhZ9rEav892_h7CmT3Lxq20Cx9vJqoNio_n7JSBk" alt="David Wilson" class="student-card__avatar">
+                        <div class="student-card__info">
+                            <h3 class="student-card__name">Moti Maatii</h3>
+                            <p class="student-card__department">Computer Science and Engineering</p>
+                        </div>
+                    </div>
+                    <button class="student-card__menu">
+                        <span class="material-symbols-outlined">more_vert</span>
+                    </button>
+                </div>
+                
+                <div class="student-card__status">
+                    <span class="badge badge--active">Active</span>
+                </div>
+                
+                <div class="student-card__footer">
+                    <p class="student-card__activity">
+                        <span class="material-symbols-outlined">schedule</span>
+                        Yesterday
+                    </p>
+                    <a href="#" class="student-card__action">
+                        View <span class="material-symbols-outlined">arrow_forward</span>
+                    </a>
+                </div>
+            </article>
+            
+            <!-- Card 5: Needs Follow-up -->
+            <article class="student-card">
+                <div class="student-card__header">
+                    <div class="student-card__profile">
+                        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCBbIkHveQPGBN5j1d7-eTs8Y_Nnq2xGgPNsAjM1SEjGhCBg4eQ1NoH8UyBwLxF7ad7mprpn_MLRea8k5c5bUcbxw-FTxlaC6OM-sQByP9mGuDqvQsMd4scpjp9J35RLRjb5ztaRDNP2FgOD3y20LVKXUlSgQg8EG3a7jtfIQSsWE9b6M4mfj2AhwreyXKcpIvLkYSpmB3pPtosz8boLReK67rTsud2LWEDFoO_TyfnxEMy6xXDBNGjgevgrL7e7xoA4mAbKKaSiUk" alt="Jessica Martinez" class="student-card__avatar">
+                        <div class="student-card__info">
+                            <h3 class="student-card__name">Lootii Latii</h3>
+                            <p class="student-card__department">Pharmacy</p>
+                        </div>
+                    </div>
+                    <button class="student-card__menu">
+                        <span class="material-symbols-outlined">more_vert</span>
+                    </button>
+                </div>
+                
+                <div class="student-card__status">
+                    <span class="badge badge--follow-up">Needs Follow-up</span>
+                </div>
+                
+                <div class="student-card__footer">
+                    <p class="student-card__activity">
+                        <span class="material-symbols-outlined">schedule</span>
+                        5 days ago
+                    </p>
+                    <a href="#" class="student-card__action">
+                        View <span class="material-symbols-outlined">arrow_forward</span>
+                    </a>
+                </div>
+            </article>
+            
+            <!-- Card 6: Active -->
+            <article class="student-card">
+                <div class="student-card__header">
+                    <div class="student-card__profile">
+                        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCZuCmr25L62P8an5nP8dhQb4cKuxValkvm2NisJ1pXAF3JoqILlmDW8-zNBCYL9iV20Jc6e4fj_wmB7TgypEYIzDMBuWVnBjHFIsrXh2ovjU1eEXFlNVxTQuSKSqn6IYDRKVYNh11NgHEV9gl-sh5WK7cbqplROLbfuuQ_2G10XIRnfSXACDyYGKiw_AiFmFM7mlx4yJeAfSUNKX0sU3wpm5xexmsms6aZNN0EhZ9rEav892_h7CmT3Lxq20Cx9vJqoNio_n7JSBk" alt="David Wilson" class="student-card__avatar">
+                        <div class="student-card__info">
+                            <h3 class="student-card__name">Beeka Beekama</h3>
+                            <p class="student-card__department">Applied Maths</p>
+                        </div>
+                    </div>
+                    <button class="student-card__menu">
+                        <span class="material-symbols-outlined">more_vert</span>
+                    </button>
+                </div>
+                
+                <div class="student-card__status">
+                    <span class="badge badge--active">Active</span>
+                </div>
+                
+                <div class="student-card__footer">
+                    <p class="student-card__activity">
+                        <span class="material-symbols-outlined">schedule</span>
+                        Just now
+                    </p>
+                    <a href="#" class="student-card__action">
+                        View <span class="material-symbols-outlined">arrow_forward</span>
+                    </a>
+                </div>
+            </article>
+        </div>
+    </main>
+    
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap">
+</body>
+</html>
